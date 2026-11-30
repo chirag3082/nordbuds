@@ -3,6 +3,9 @@
 Control OnePlus Nord Buds 3 Pro from Windows: noise control, equalizer, BassWave, game mode,
 dual connection, tap controls, battery. No phone or HeyMelody needed.
 
+Download `NordBudsTray.exe` and `nordbuds.exe` from the
+[latest release](https://github.com/chirag3082/nordbuds/releases/latest), or build them yourself (below).
+
 - `dist\NordBudsTray.exe`: tray icon and flyout. Ctrl+Alt+1 / 2 / 3 = cancelling / off / transparency.
   Right-click the icon for "Start with Windows" and "Quit".
 - `dist\nordbuds.exe`: command line. Run it with no arguments for help. It goes through the tray app
@@ -32,3 +35,7 @@ The wire format is in [PROTOCOL.md](PROTOCOL.md).
 Starting point: balv1nder/Cracked-Oneplus_NordBuds4Pro, a fork of Vedant1521/Cracked-Oneplus_buds.
 Command ids came from the protocol notes of Gadgetbridge (AGPL-3.0) and QuickBuds (GPL-3.0). The code
 here is written from scratch; everything in PROTOCOL.md was checked on real buds unless marked.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
