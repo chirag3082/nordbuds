@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><AssemblyName>nordbuds</AssemblyName></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../NordBuds.Core/NordBuds.Core.csproj" /></ItemGroup>
+</Project>
